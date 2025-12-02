@@ -1,0 +1,70 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-9PV1HGTC
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-09
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7201:f490:67c7:a4cd%9(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 671744039
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-4F-18-45-F8-54-F6-B9-B3-02
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : FA-54-F6-B9-93-22
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : FA-54-F6-B9-83-32
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6E MT7902 Wireless LAN Card
+   Physical Address. . . . . . . . . : 10-17-74-F9-A7-67
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:448a:708e:1c48:db45:d35a:8a40:f351(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2001:448a:708e:1c48:754c:9b2a:e95b:bfa9(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::8b82:16c:446b:81ce%17(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.1.26(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Tuesday, December 2, 2025 2:48:47 PM
+   Lease Expires . . . . . . . . . . : Wednesday, December 3, 2025 2:48:47 PM
+   Default Gateway . . . . . . . . . : fe80::1%17
+                                       192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 284710134
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-4F-18-45-F8-54-F6-B9-B3-02
+   DNS Servers . . . . . . . . . . . : 2001:4489:708:102::2
+                                       2001:4489:706:102::2
+                                       2001:4488:0:1::76
+                                       180.250.245.141
+                                       180.250.245.134
+                                       2001:4489:708:102::2
+                                       2001:4489:706:102::2
+                                       2001:4488:0:1::76
+   NetBIOS over Tcpip. . . . . . . . : Enabled
